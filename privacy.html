@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typee: privacy</title>
+<!-- Must say what the app does: core/src/journal.rs, core/src/outbox.rs, server/, licence-server/. -->
+<style>
+  :root { color-scheme: light dark; --ground: #eef5fb; --ink: #17395a; --quiet: #4d6b87; --mark: #2b6cb0; }
+  @media (prefers-color-scheme: dark) { :root { --ground: #0f1c29; --ink: #dce9f5; --quiet: #9db4ca; --mark: #8fc1f0; } }
+  body { margin: 0; background: var(--ground); color: var(--ink); font: 18px/1.55 system-ui, sans-serif; }
+  main { max-width: 660px; margin: 0 auto; padding: 16px 22px 72px; }
+  nav { display: flex; gap: 4px; margin-left: -12px; }
+  nav a { padding: 10px 12px; color: var(--mark); }
+  nav a[aria-current] { color: var(--ink); text-decoration: none; }
+  h1 { font-size: 34px; line-height: 1.2; font-weight: 400; letter-spacing: -.6px; margin: 20px 0 4px; text-wrap: balance; }
+  h2 { font-size: 21px; line-height: 1.3; margin: 34px 0 8px; }
+  .date { color: var(--quiet); margin: 0 0 18px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin-bottom: 8px; }
+  .js article:not(.on) { display: none; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#ru" lang="ru">Русский</a><a href="#en" lang="en">English</a><a href="#tr" lang="tr">Türkçe</a></nav>
+<article lang="ru" id="ru">
+<h1>Конфиденциальность Typee</h1>
+<p class="date">Действует с 27 декабря 2026</p>
+<p>Typee — клавиатура для iPhone и Android. Здесь сказано, что она знает о вас, что может уйти с телефона и как это удалить.</p>
+<h2>Главное</h2>
+<ul>
+<li>Typee исправляет и переводит прямо на телефоне. Для этого текст никуда не отправляется.</li>
+<li>Пока вы не согласились, клавиатура не отправляет ни слов, ни счётчиков, ни записей о сбоях.</li>
+<li>Рекламы и чужих счётчиков в Typee нет. Данные никому не продаются.</li>
+<li>Регистрации нет. Имя, почту и номер телефона Typee не спрашивает.</li>
+</ul>
+<h2>Что остаётся на телефоне</h2>
+<ul>
+<li>Настройки, ваши слова и сокращения, выученные клавиатурой слова и привычки ваших касаний.</li>
+<li>Имена из контактов, если вы включили «Имена из контактов не исправлять». Они нужны только затем, чтобы не исправлять их и предлагать, если вы промахнулись. Разработчику они не отправляются, даже среди исправленных слов.</li>
+<li>Фото, которое вы поставили фоном клавиатуры: уменьшенная копия, без места и времени съёмки. Она никуда не отправляется и не попадает в резервную копию. Остальных ваших снимков Typee не видит. Удалить фото можно там же, где вы его подгоняли.</li>
+<li>Записи о сбоях клавиатуры, без вашего текста.</li>
+<li>Телефон может сохранить настройки и ваши слова в своей резервной копии, у Google или Apple.</li>
+</ul>
+<h2>Что отправляется, если вы нажали «Помочь»</h2>
+<ul>
+<li>Слова, которые клавиатура исправила или в которых ошиблась: что набрано, что она предложила, что осталось. Если автоисправление выключено — опечатки, которые вы исправили сами. Обычные верные слова не отправляются, только их число.</li>
+<li>Новые слова, которые она запомнила, если вы набрали их без заглавной буквы: с заглавной это может быть имя, такие только считаются. У слова — запомнилось оно само или вы добавили его свайпом и знает ли его словарь самого телефона.</li>
+<li>Точки касаний в этих словах, язык и раскладка.</li>
+<li>Настройки клавиатуры: размер и вид, языки и какие функции включены.</li>
+<li>Сколько раз помогли запятые на ходу, эмодзи, буфер обмена, жесты, перевод, проверка текста и другое: только числа.</li>
+<li>Насколько далеко от середины каждой буквы попадают пальцы: суммы за сотни касаний, по которым текст не восстановить.</li>
+<li>Тех, кто согласился раньше, приложение спрашивает заново. Пока ответа нет, эти три вида данных не записываются.</li>
+<li>Счётчики: сколько набрано слов и букв, сколько раз стёрто, как долго была открыта клавиатура, какая тема стояла (о своём фото — только то, что это фото).</li>
+<li>Сколько времени, памяти и процессора тратит клавиатура, и записи о её сбоях.</li>
+<li>Модель телефона, версии системы и Typee, случайный номер установки.</li>
+<li>Это нужно только для того, чтобы видеть, где клавиатура ошибается, и исправлять это.</li>
+</ul>
+<h2>Чего клавиатура не записывает никогда</h2>
+<ul>
+<li>Пароли, адреса почты и сайтов, числа, коды и номера карт в полях, которые так помечены.</li>
+<li>Поля, где приложение попросило клавиатуру не запоминать, например в режиме инкогнито.</li>
+<li>Слова, которые остались такими, как вы их набрали: считается только, сколько их было.</li>
+</ul>
+<h2>Если вы пишете разработчику</h2>
+<ul>
+<li>Настройки → «Написать мне». Отправляется только по кнопке «Отправить», даже если вы не соглашались на сбор данных.</li>
+<li>Уходит то, что вы написали, контакт для ответа (если указали), модель телефона, версии системы и Typee, язык приложения. Набранный на клавиатуре текст и номер установки не отправляются.</li>
+<li>Сообщения видит только разработчик. Они хранятся год. Чтобы удалить раньше, напишите об этом там же или на почту.</li>
+</ul>
+<h2>Как передумать и удалить</h2>
+<ul>
+<li>Настройки → «Данные и перенос» → «Данные о наборе». Там видно, что записано, и там же отправка выключается.</li>
+<li>«Удалить всё» стирает данные с телефона и с нашего сервера. Без связи запрос дождётся её.</li>
+<li>Если просто удалить Typee, запрос на сервер не уйдёт. Сначала нажмите «Удалить всё».</li>
+<li>После удаления остаются только общие счётчики за день, например «слово исправлено столько раз». В них нет номера установки, и узнать, чьи это слова, нельзя. Всё, где есть слова, стирается через 90 дней.</li>
+</ul>
+<h2>Где и сколько хранится</h2>
+<ul>
+<li>На серверах Cloudflare, данные идут туда зашифрованными. Базу видит только разработчик Typee.</li>
+<li>Присланное целиком хранится 60 дней. Слова, записи о сбоях и номер установки — 90 дней, номер — с последней отправки. Общие числа без слов — без срока.</li>
+<li>Адрес в интернете (IP) видит Cloudflare, как любой сервер. Мы его не сохраняем.</li>
+</ul>
+<h2>Покупки</h2>
+<ul>
+<li>Платит за покупку Google Play или App Store. Номер карты Typee не видит.</li>
+<li>Чтобы открыть купленное, наш сервер спрашивает магазин о покупке и хранит: зашифрованный отпечаток чека и телефона, что куплено, даты, версию Typee и ответ магазина, подлинное ли это приложение.</li>
+<li>С тем, что вы печатаете, это не связано: у покупок отдельный сервер.</li>
+</ul>
+<h2>Интернет, микрофон, «Полный доступ»</h2>
+<ul>
+<li>Словари, переводчики и модели проверки текста скачиваются с Cloudflare или GitHub. Текста в этих запросах нет. Сама проверка идёт на телефоне.</li>
+<li>Голосовой ввод на Android делает распознавание речи самого телефона, обычно Google, по его правилам. Typee звук не хранит.</li>
+<li>Перевод на iPhone может делать сама система Apple.</li>
+<li>«Полный доступ» на iPhone нужен для настроек, живых тем, скачивания и отправки, на которую вы согласились.</li>
+</ul>
+<h2>Дети</h2>
+<ul>
+<li>Typee не рассчитан на детей до 13 лет и не собирает данные о них намеренно.</li>
+</ul>
+<h2>Вопросы и изменения</h2>
+<ul>
+<li>Почта разработчика указана на странице Typee в Google Play и App Store. Можно спросить, что о вас хранится, или попросить удалить: понадобится номер установки, он есть только на вашем телефоне.</li>
+<li>Если правила изменятся, здесь появится новая дата, а о новых видах данных Typee спросит заново.</li>
+</ul>
+</article>
+<article lang="en" id="en">
+<h1>Typee privacy</h1>
+<p class="date">In force since 27 December 2026</p>
+<p>Typee is a keyboard for iPhone and Android. This page says what it knows about you, what can leave your phone, and how to delete it.</p>
+<h2>In short</h2>
+<ul>
+<li>Typee corrects and translates on the phone itself. Your text is not sent anywhere for that.</li>
+<li>Until you agree, the keyboard sends no words, no counters and no crash records.</li>
+<li>There are no ads and no third-party trackers in Typee. Data is not sold to anyone.</li>
+<li>There is no account. Typee does not ask for your name, email or phone number.</li>
+</ul>
+<h2>What stays on the phone</h2>
+<ul>
+<li>Settings, your words and shortcuts, the words the keyboard has learned, and the habits of your touches.</li>
+<li>Names from your contacts, if you turned that setting on. They are used only so as not to correct them and to offer them when you miss a key. They are not sent to the developer, not even among the corrected words.</li>
+<li>The photo you set as the keyboard’s background: a smaller copy, without the place and time it was taken. It is not sent anywhere and does not go into backups. Typee does not see your other pictures. You can delete the photo on the same screen where you fitted it.</li>
+<li>Records of keyboard crashes, without your text.</li>
+<li>The phone may keep the settings and your words in its own backup, with Google or Apple.</li>
+</ul>
+<h2>What is sent if you agreed to help</h2>
+<ul>
+<li>The words the keyboard corrected or got wrong: what was typed, what it offered, what stayed. With autocorrect off, the typos you fixed yourself. Ordinary correct words are not sent, only how many there were.</li>
+<li>New words it has learned, if you typed them without a capital letter: with a capital it may be a name, so those are only counted. With each: whether it was learned by itself or you added it with a swipe, and whether the phone’s own dictionary knows it.</li>
+<li>The points you touched in those words, the language and layout.</li>
+<li>The keyboard's settings: its size and shape, the languages and which features are on.</li>
+<li>How often live commas, emoji, the clipboard, gestures, translation, the text check and other helpers were used: numbers only.</li>
+<li>How far from the middle of each letter your fingers land: sums over hundreds of touches, from which no text can be rebuilt.</li>
+<li>If you agreed earlier, the app asks you again. Until you answer, these three kinds of data are not written down.</li>
+<li>Counters: how many words and letters were typed, how often something was erased, how long the keyboard was open, which theme it had (of your own photo, only that it is a photo).</li>
+<li>How much time, memory and processor the keyboard uses, and records of its crashes.</li>
+<li>The phone model, the versions of the system and of Typee, and a random installation number.</li>
+<li>This is used only to see where the keyboard gets things wrong and to fix it.</li>
+</ul>
+<h2>What the keyboard never records</h2>
+<ul>
+<li>Passwords, email and web addresses, numbers, codes and card numbers in fields marked as such.</li>
+<li>Fields where an app asked the keyboard not to remember, for example in incognito mode.</li>
+<li>Words that stayed as you typed them: only how many there were is counted.</li>
+</ul>
+<h2>If you write to the developer</h2>
+<ul>
+<li>Settings → “Write to me”. It is sent only when you press “Send”, even if you have not agreed to data collection.</li>
+<li>What goes: what you wrote, how to reply to you (if you said), your phone model, the versions of the system and Typee, the app’s language. What you typed on the keyboard and the installation number are not sent.</li>
+<li>Only the developer sees the messages. They are kept for a year. To have one deleted sooner, say so in the same place or by email.</li>
+</ul>
+<h2>Changing your mind and deleting</h2>
+<ul>
+<li>Settings → “Data and transfer” → “Typing data”. It shows what is recorded, and sending is turned off there.</li>
+<li>“Delete all” removes the data from the phone and from our server. Without a connection the request waits for one.</li>
+<li>Uninstalling Typee does not send that request. Press “Delete all” first.</li>
+<li>Only general daily counters stay, such as “this word was corrected so many times”. They hold no installation number, so nobody can tell whose words they were. Whatever holds words is deleted after 90 days.</li>
+</ul>
+<h2>Where it is kept and for how long</h2>
+<ul>
+<li>On Cloudflare’s servers; data travels there encrypted. Only the developer of Typee can see the database.</li>
+<li>What was sent is kept whole for 60 days. Words, crash records and the installation number are kept for 90 days, the number counting from the last sending. Counts without words have no time limit.</li>
+<li>Cloudflare sees your internet (IP) address, as any server does. We do not store it.</li>
+</ul>
+<h2>Purchases</h2>
+<ul>
+<li>Google Play or the App Store takes the payment. Typee never sees your card number.</li>
+<li>To open what you bought, our server asks the shop about the purchase and keeps: a hashed fingerprint of the receipt and of the phone, what was bought, dates, Typee’s version, and the shop’s answer whether the app is genuine.</li>
+<li>This is not linked to what you type: purchases have a server of their own.</li>
+</ul>
+<h2>Internet, microphone, Full Access</h2>
+<ul>
+<li>Dictionaries, translators and text-check models are downloaded from Cloudflare or GitHub. There is no text in those requests. The check itself runs on the phone.</li>
+<li>Voice input on Android is done by the phone’s own speech recognition, usually Google’s, under its rules. Typee does not store sound.</li>
+<li>On iPhone, translation may be done by Apple’s system.</li>
+<li>Full Access on iPhone is needed for settings, live themes, downloads, and the sending you agreed to.</li>
+</ul>
+<h2>Children</h2>
+<ul>
+<li>Typee is not meant for children under 13 and does not knowingly collect data about them.</li>
+</ul>
+<h2>Questions and changes</h2>
+<ul>
+<li>The developer’s email is on Typee’s page in Google Play and the App Store. You can ask what is kept about you or ask to delete it: the installation number is needed, and only your phone has it.</li>
+<li>If these rules change, the date here changes, and Typee will ask again about any new kind of data.</li>
+</ul>
+</article>
+<article lang="tr" id="tr">
+<h1>Typee gizlilik</h1>
+<p class="date">Yürürlük tarihi: 27 Aralık 2026</p>
+<p>Typee, iPhone ve Android için bir klavyedir. Bu sayfa hakkınızda ne bildiğini, telefondan neyin çıkabileceğini ve bunun nasıl silineceğini anlatır.</p>
+<h2>Kısaca</h2>
+<ul>
+<li>Typee düzeltmeyi ve çeviriyi telefonun kendisinde yapar. Bunun için metniniz hiçbir yere gönderilmez.</li>
+<li>Siz kabul edene kadar klavye ne kelime, ne sayaç, ne de çökme kaydı gönderir.</li>
+<li>Typee’de reklam ve başkalarının izleyicileri yoktur. Veriler kimseye satılmaz.</li>
+<li>Hesap yoktur. Typee adınızı, e-postanızı veya telefon numaranızı sormaz.</li>
+</ul>
+<h2>Telefonda kalanlar</h2>
+<ul>
+<li>Ayarlar, kelimeleriniz ve kısaltmalarınız, klavyenin öğrendiği kelimeler ve dokunma alışkanlıklarınız.</li>
+<li>O ayarı açtıysanız kişilerinizdeki adlar. Yalnızca bu adları düzeltmemek ve yanlış tuşa bastığınızda önermek için kullanılır. Düzeltilen kelimeler arasında bile geliştiriciye gönderilmez.</li>
+<li>Klavye arka planı yaptığınız fotoğraf: çekildiği yer ve zaman bilgisi olmayan, küçültülmüş bir kopya. Hiçbir yere gönderilmez ve yedeklere girmez. Typee diğer fotoğraflarınızı görmez. Fotoğrafı, ayarladığınız ekranda silebilirsiniz.</li>
+<li>Metniniz olmadan klavye çökme kayıtları.</li>
+<li>Telefon, ayarları ve kelimelerinizi Google veya Apple’daki kendi yedeğinde saklayabilir.</li>
+</ul>
+<h2>Yardım etmeyi kabul ettiyseniz gönderilenler</h2>
+<ul>
+<li>Klavyenin düzelttiği veya yanıldığı kelimeler: ne yazıldı, ne önerdi, ne kaldı. Otomatik düzeltme kapalıysa kendiniz düzelttiğiniz yazım hataları. Doğru yazılmış sıradan kelimeler gönderilmez, yalnızca sayıları gönderilir.</li>
+<li>Büyük harf kullanmadan yazdıysanız klavyenin öğrendiği yeni kelimeler: büyük harfli olan bir ad olabilir, onlar yalnızca sayılır. Her biri için: kendiliğinden mi öğrenildiği yoksa kaydırarak mı eklediğiniz ve telefonun kendi sözlüğünün onu bilip bilmediği.</li>
+<li>Bu kelimelerde dokunduğunuz noktalar, dil ve düzen.</li>
+<li>Klavye ayarları: boyutu ve görünümü, diller ve hangi özelliklerin açık olduğu.</li>
+<li>Yazarken eklenen virgüllerin, emojinin, panonun, hareketlerin, çevirinin, metin denetiminin ve diğer yardımların kaç kez kullanıldığı: yalnızca sayılar.</li>
+<li>Parmaklarınızın her harfin ortasından ne kadar uzağa dokunduğu: yüzlerce dokunuşun toplamları; bunlardan metin geri oluşturulamaz.</li>
+<li>Daha önce kabul ettiyseniz uygulama yeniden sorar. Yanıt verene kadar bu üç tür veri kaydedilmez.</li>
+<li>Sayaçlar: kaç kelime ve harf yazıldı, kaç kez silindi, klavye ne kadar açık kaldı, hangi tema kullanıldı (kendi fotoğrafınız için yalnızca fotoğraf olduğu).</li>
+<li>Klavyenin ne kadar zaman, bellek ve işlemci harcadığı ve çökme kayıtları.</li>
+<li>Telefon modeli, sistemin ve Typee’nin sürümü, rastgele bir kurulum numarası.</li>
+<li>Bunlar yalnızca klavyenin nerede yanıldığını görüp düzeltmek için kullanılır.</li>
+</ul>
+<h2>Klavyenin asla kaydetmedikleri</h2>
+<ul>
+<li>Böyle işaretlenmiş alanlardaki parolalar, e-posta ve site adresleri, sayılar, kodlar ve kart numaraları.</li>
+<li>Uygulamanın klavyeden hatırlamamasını istediği alanlar, örneğin gizli modda.</li>
+<li>Yazdığınız gibi kalan kelimeler: yalnızca kaç tane oldukları sayılır.</li>
+</ul>
+<h2>Geliştiriciye yazarsanız</h2>
+<ul>
+<li>Ayarlar → “Bana yazın”. Veri toplamayı kabul etmemiş olsanız bile, yalnızca “Gönder”e bastığınızda gönderilir.</li>
+<li>Gidenler: yazdığınız mesaj, yanıt için iletişim bilgisi (yazdıysanız), telefon modeli, sistem ve Typee sürümleri, uygulamanın dili. Klavyede yazdığınız metin ve kurulum numarası gönderilmez.</li>
+<li>Mesajları yalnızca geliştirici görür. Bir yıl saklanır. Daha erken silinmesini isterseniz aynı yerden veya e-postayla yazın.</li>
+</ul>
+<h2>Vazgeçmek ve silmek</h2>
+<ul>
+<li>Ayarlar → “Veriler ve aktarım” → “Yazma verileri”. Kaydedilenler orada görünür, gönderme de oradan kapatılır.</li>
+<li>“Tümünü sil” verileri telefondan ve sunucumuzdan siler. Bağlantı yoksa istek bağlantıyı bekler.</li>
+<li>Typee’yi kaldırmak bu isteği göndermez. Önce “Tümünü sil” düğmesine basın.</li>
+<li>Yalnızca “bu kelime şu kadar düzeltildi” gibi günlük genel sayaçlar kalır. Bunlarda kurulum numarası yoktur, kelimelerin kime ait olduğu anlaşılamaz. Kelime içeren her şey 90 gün sonra silinir.</li>
+</ul>
+<h2>Nerede ve ne kadar saklanır</h2>
+<ul>
+<li>Cloudflare sunucularında; veriler oraya şifreli gider. Veritabanını yalnızca Typee geliştiricisi görür.</li>
+<li>Gönderilenler bütün olarak 60 gün saklanır. Kelimeler, çökme kayıtları ve kurulum numarası 90 gün saklanır; numara için süre son gönderimden başlar. Kelime içermeyen sayaçların süresi yoktur.</li>
+<li>İnternet (IP) adresinizi her sunucu gibi Cloudflare görür. Biz saklamayız.</li>
+</ul>
+<h2>Satın almalar</h2>
+<ul>
+<li>Ödemeyi Google Play veya App Store alır. Typee kart numaranızı görmez.</li>
+<li>Satın aldığınızı açmak için sunucumuz mağazaya sorar ve şunları saklar: makbuzun ve telefonun şifrelenmiş parmak izi, ne alındığı, tarihler, Typee sürümü ve mağazanın uygulamanın gerçek olup olmadığına dair yanıtı.</li>
+<li>Bunun yazdıklarınızla ilgisi yoktur: satın almaların ayrı bir sunucusu vardır.</li>
+</ul>
+<h2>İnternet, mikrofon, Tam Erişim</h2>
+<ul>
+<li>Sözlükler, çeviriciler ve metin denetimi modelleri Cloudflare veya GitHub’dan indirilir. Bu isteklerde metin yoktur. Denetimin kendisi telefonda yapılır.</li>
+<li>Android’de sesle yazmayı telefonun kendi konuşma tanıması, genellikle Google, kendi kurallarıyla yapar. Typee sesi saklamaz.</li>
+<li>iPhone’da çeviriyi Apple’ın sistemi yapabilir.</li>
+<li>iPhone’da Tam Erişim; ayarlar, canlı temalar, indirmeler ve kabul ettiğiniz gönderim için gerekir.</li>
+</ul>
+<h2>Çocuklar</h2>
+<ul>
+<li>Typee 13 yaşından küçükler için değildir ve onlar hakkında bilerek veri toplamaz.</li>
+</ul>
+<h2>Sorular ve değişiklikler</h2>
+<ul>
+<li>Geliştiricinin e-postası Typee’nin Google Play ve App Store sayfasındadır. Hakkınızda ne saklandığını sorabilir veya silinmesini isteyebilirsiniz: kurulum numarası gerekir, o da yalnızca sizin telefonunuzdadır.</li>
+<li>Kurallar değişirse buradaki tarih değişir; yeni bir veri türü için Typee yeniden sorar.</li>
+</ul>
+</article>
+</main>
+<script>
+  // The language after "#", else the phone's; without scripts all three stand one after another.
+  const root = document.documentElement;
+  function show() {
+    const asked = [location.hash.slice(1), ...navigator.languages.map((l) => l.slice(0, 2)), "en"];
+    const lang = asked.find((l) => document.querySelector(`article[lang="${l}"]`));
+    root.classList.add("js");
+    root.lang = lang;
+    document.querySelectorAll("article").forEach((a) => a.classList.toggle("on", a.lang === lang));
+    document.querySelectorAll("nav a").forEach((a) => a.lang === lang ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+    document.title = document.querySelector("article.on h1").textContent;
+    scrollTo(0, 0);
+  }
+  addEventListener("hashchange", show);
+  show();
+</script>
+</body>
+</html>
